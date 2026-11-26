@@ -355,7 +355,7 @@ def ejecutar_t25():
             "p_valor_t_pareada": p_val_xgb,
             "wilcoxon_stat": stat_w_xgb,
             "p_valor_wilcoxon": p_val_w_xgb,
-            "conclusion_h1": "Se RECHAZA H1 (OLS hedónico supera a XGBoost en test con menor RMSE)",
+            "conclusion_h1": "No respalda H1 (el OLS hedónico tiene menor RMSE que XGBoost en prueba)",
         },
         {
             "contraste": "Random Forest P1 vs OLS Hedónico P2",
@@ -366,7 +366,7 @@ def ejecutar_t25():
             "p_valor_t_pareada": p_val_rf,
             "wilcoxon_stat": stat_w_rf,
             "p_valor_wilcoxon": p_val_w_rf,
-            "conclusion_h1": "Se RECHAZA H1 (OLS hedónico supera a Random Forest en test con menor RMSE)",
+            "conclusion_h1": "No respalda H1 (el OLS hedónico tiene menor RMSE que Random Forest en prueba)",
         },
     ]
 
